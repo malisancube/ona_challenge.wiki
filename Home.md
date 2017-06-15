@@ -6,18 +6,18 @@ The rank for each community by the percentage of broken water points.
 There should be a top level object or function calculate("http://..."), which returns a data structure with the above information, something like:
 
 ```
-`{`
-  `"number_functional": 50,`
-  `"communityA": {`
-    `"number_functional": 8,`
-    `"ranking": 1,`
-  `},`
-  `"communityB": {`
-    `"number_functional": 6,`
-    `"ranking": 2,`
-  `},`
-  `...`
-`}`
+{
+  "number_functional": 50,
+  "communityA": {
+    "number_functional": 8,
+    "ranking": 1,
+  },
+  "communityB": {
+    "number_functional": 6,
+    "ranking": 2,
+  },
+  ...
+}
 ```
 
 But that’s just a suggestion and we can think of alternative, maybe better, data structures to use.
