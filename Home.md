@@ -5,6 +5,7 @@ The number of water points per community,
 The rank for each community by the percentage of broken water points.
 There should be a top level object or function calculate("http://..."), which returns a data structure with the above information, something like:
 
+```
 `{`
   `"number_functional": 50,`
   `"communityA": {`
@@ -17,6 +18,7 @@ There should be a top level object or function calculate("http://..."), which re
   `},`
   `...`
 `}`
+```
 
 But that’s just a suggestion and we can think of alternative, maybe better, data structures to use.
 We will use a water point dataset that contains many columns, the relevant ones are:
